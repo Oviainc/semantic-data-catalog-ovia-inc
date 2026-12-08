@@ -374,7 +374,7 @@ verification. No private data is sent to or persisted in the public cache.
 
 For questions or contributions, please contact:
 
-- Florian Hoelken — [hoelken@uni-wuppertal.de](mailto:hoelken@uni-wuppertal.de)
+- Florian Hoelken, [hoelken@uni-wuppertal.de](mailto:hoelken@uni-wuppertal.de)
 
 ## Backend tests
 
